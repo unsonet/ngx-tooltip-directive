@@ -1,0 +1,26 @@
+{
+  "name": "@unsonet/ngx-tooltip-directive",
+  "description": "Tooltip for Angular.",
+  "version": "0.1.0",
+  "originalPackage": "@drozhzhin-n-e/ng2-tooltip-directive@2.10.0",
+  "author": {
+    "name": "Nikita Drozhzhin",
+    "email": "drozhzhin.n.e@gmail.com"
+  },
+  "keywords": [
+    "Angular",
+    "Angular 2",
+    "ng2",
+    "ngx",
+    "tooltip",
+    "popover"
+  ],
+  "dependencies": {
+    "@unsonet/js-utils": "workspace:*"
+  },
+  "peerDependencies": {
+    "@angular/common": ">=19.0.0 <22.0.0",
+    "@angular/core": ">=19.0.0 <22.0.0"
+  },
+  "sideEffects": false
+}

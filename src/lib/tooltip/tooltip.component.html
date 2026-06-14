@@ -1,0 +1,11 @@
+@if (isThemeLight) {
+  <div class="tooltip-arrow"></div>
+}
+@if (options['contentType'] === 'template') {
+  <div>
+    <ng-container *ngTemplateOutlet="value"></ng-container>
+  </div>
+} @else {
+  <div [ngStyle]="{'padding': '5px 8px'}" [innerHTML]="value"></div>
+}
+
